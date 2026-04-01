@@ -1,10 +1,7 @@
 # 👋 Hi there, I'm Foyzul Abrar Chowdhury
 ### .NET Software Engineer 
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=foyzulabrarchy&show_icons=true&theme=nord&hide_border=true" alt="Foyzul's GitHub Stats" />
-</p>
-
+ 
 ---
 
 ## 👨‍💻 About Me
